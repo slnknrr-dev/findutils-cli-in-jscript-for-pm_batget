@@ -1,0 +1,41 @@
+== find
+src
+src\lib
+src\lib\util.c
+src\lib\util.h
+src\main.c
+.\src\lib\util.c
+.\src\main.c
+.\empty
+docs\big.txt
+docs\README.md
+docs\zero.txt
+.\docs
+.\empty
+.\src
+.\src\lib\util.h
+src\lib\util.c
+src\lib\util.h
+.\src\main.c
+util.c 11 2 src\lib
+main.c 30 1 src
+int main(void) { return 0; }
+1:extern int util;
+.\docs\zero.txt
+find: 'nosuch': No such file or directory
+rc 1
+find: unknown predicate '-bogus'
+rc 1
+ok delete
+== xargs
+src\lib\util.c src\main.c
+got src\lib\util.c
+got src\main.c
+a b c
+d "e f" g
+[one]
+[two]
+x y
+z
+extern int util;
+rc 123
