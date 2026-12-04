@@ -1,6 +1,6 @@
 name: release
 
-# Checks, builds one batpak pack per command with jslib, tests the build and the packs,
+# Checks the sources and the wrappers jspkg writes, tests them as batget installs them and as batpak packs,
 # and, when the version in README.md has no release yet, releases it from main.
 
 on:
@@ -14,6 +14,6 @@ permissions:
 
 jobs:
   package:
-    uses: slnknrr-dev/jslib-lib-in-jscript-for-pm_batget/.github/workflows/jspkg.yml@v0.1.2
+    uses: slnknrr-dev/jslib-lib-in-jscript-for-pm_batget/.github/workflows/jspkg.yml@v0.2.0
     with:
-      jslib: v0.1.2
+      jslib: v0.2.0

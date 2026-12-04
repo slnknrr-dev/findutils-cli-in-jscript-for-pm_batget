@@ -5,10 +5,11 @@ find и xargs для Windows, с опциями и сообщениями GNU, �
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.2.0 |
 | category | system |
 | bin | `find` `xargs` |
-| asset | `find.bat` `xargs.bat` |
+| src | `findutils.js` `findutils.wsf` |
+| depends | `jslib` |
 | license | MIT |
 
 ```bat
@@ -19,7 +20,7 @@ find . -name "*.tmp" -print0 | xargs -0 del
 dir /b *.txt | xargs -n 1 findstr /c:TODO
 ```
 
-Обе команды — в `src/findutils.js`, на [jslib][]; CI упаковывает каждую в один `.bat` с помощью [batpak][].
+Обе команды — в `src/findutils.js`, на [jslib][]; batget ставит исходники вместе с jslib; CI ещё упаковывает каждую в один `.bat` с помощью [batpak][] для работы без banix.
 
 Пакет [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin) — Unix-подобного окружения для Windows на batch.
 

@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<package>
+<job id="find"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="findutils.js"/><script language="JScript">main("find");</script></job>
+<job id="xargs"><script language="JScript" src="..\..\.balib\jslib\jslib.js"/><script language="JScript" src="findutils.js"/><script language="JScript">main("xargs");</script></job>
+</package>

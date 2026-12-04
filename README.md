@@ -5,10 +5,11 @@ find and xargs for Windows, with GNU options and messages, written in JScript.
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.1.0 |
+| version | 0.2.0 |
 | category | system |
 | bin | `find` `xargs` |
-| asset | `find.bat` `xargs.bat` |
+| src | `findutils.js` `findutils.wsf` |
+| depends | `jslib` |
 | license | MIT |
 
 ```bat
@@ -19,7 +20,7 @@ find . -name "*.tmp" -print0 | xargs -0 del
 dir /b *.txt | xargs -n 1 findstr /c:TODO
 ```
 
-Both commands are in `src/findutils.js`, on [jslib][]; CI packs each into one `.bat` file with [batpak][].
+Both commands are in `src/findutils.js`, on [jslib][]; batget installs the sources together with jslib; CI also packs each into one `.bat` file with [batpak][] for use without banix.
 
 A package of [banix](https://github.com/slnknrr-dev/banix-system-in-batchfile-for-sysadmin), a Unix-like userland for Windows written in batch.
 
