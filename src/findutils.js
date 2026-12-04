@@ -1,5 +1,5 @@
 // findutils: find and xargs for Windows, in JScript, on jslib.
-var PKG = "findutils", VERSION = "0.2.0";
+var PKG = "findutils", VERSION = "0.2.1";
 
 // run a command line through cmd; its output passes through as text; returns the exit code
 function passthrough(cmdline) {

@@ -5,7 +5,7 @@ find и xargs для Windows, с опциями и сообщениями GNU, �
 | field | value |
 |---|---|
 | kind | cli |
-| version | 0.2.0 |
+| version | 0.2.1 |
 | category | system |
 | bin | `find` `xargs` |
 | src | `findutils.js` `findutils.wsf` |

@@ -14,6 +14,6 @@ permissions:
 
 jobs:
   package:
-    uses: slnknrr-dev/jslib-lib-in-jscript-for-pm_batget/.github/workflows/jspkg.yml@v0.2.0
+    uses: slnknrr-dev/jslib-lib-in-jscript-for-pm_batget/.github/workflows/jspkg.yml@v0.2.1
     with:
-      jslib: v0.2.0
+      jslib: v0.2.1
